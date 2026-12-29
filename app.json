@@ -1,24 +1,18 @@
 {
   "expo": {
-    "name": "carefree-yellow-toffee",
-    "slug": "snack-1b1b3aa5-9c64-40b9-a26f-33de99f412cf",
+    "name": "Student Q&A",
+    "slug": "student-qa-native",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.babranakigozi.studentqa",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#E6F4FE"
       }
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
     }
   }
 }
